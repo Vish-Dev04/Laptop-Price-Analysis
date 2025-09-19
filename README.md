@@ -2,7 +2,7 @@
 
 This report presents a detailed analysis of the factors influencing laptop prices based on the provided dataset. We'll explore how specifications like company, RAM, CPU, and storage type correlate with the final price.
 
-1. Data Overview
+# 1. Data Overview
 The dataset contains various attributes for over 1,000 laptops, including:
 
 Company: Manufacturer of the laptop.
@@ -23,7 +23,7 @@ OS: The operating system installed on the laptop.
 
 No significant data cleaning was required as the dataset was well-structured.
 
-2. Exploratory Data Analysis & Key Insights
+# 2. Exploratory Data Analysis & Key Insights
 Price Distribution
 The distribution of laptop prices is right-skewed, indicating that most laptops fall into a lower price range (around 500-1200 Euros), with fewer, more expensive models extending up to 6000 Euros. The average price is approximately 1124 Euros.
 
@@ -60,7 +60,7 @@ HDD (Hard Disk Drive): Laptops equipped only with HDDs are typically the most af
 Operating System vs. Price
 Laptops running macOS and Windows 10 tend to be the most expensive. Models sold with Linux or No OS are generally cheaper, as they reduce licensing costs for the manufacturer.
 
-3. Correlation of Features
+# 3. Correlation of Features
 A correlation heatmap reveals the relationships between numerical features:
 
 RAM has one of the strongest positive correlations with price.
@@ -69,7 +69,7 @@ Screen dimensions (ScreenW, ScreenH) also show a strong positive correlation wit
 
 Weight has a moderate positive correlation with price, which might seem counterintuitive. However, this is because high-performance (and more expensive) components found in gaming laptops and workstations tend to be heavier.
 
-4. Conclusion
+# 4. Conclusion
 The analysis confirms that several key factors drive laptop prices:
 
 Brand & Type: Premium brands (Razer, Apple) and specialized types (Gaming, Workstation) command the highest prices.
